@@ -1,0 +1,6 @@
+@NetmindBlog_HostAddress = http://localhost:5149
+
+GET {{NetmindBlog_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
