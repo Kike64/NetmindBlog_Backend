@@ -26,6 +26,7 @@ namespace NetmindBlog.Infrastructure.Repositories
             return _context.Posts
                 .Include(p => p.User)
                 .Include(p => p.Comments)
+                .ThenInclude(c => c.User)
                 .FirstOrDefaultAsync(x => x.IdPost == id);
         }
 

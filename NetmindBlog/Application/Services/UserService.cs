@@ -86,7 +86,9 @@ namespace NetmindBlog.Application.Services
             var claims = new[]
             {
                 new Claim(JwtRegisteredClaimNames.Sub, user.IdUser.ToString()),
-                new Claim("username", user.UserName)
+                new Claim("username", user.UserName),
+                new Claim("name", user.Name),
+                new Claim("lastname", user.LastName)
             };
 
             var token = new JwtSecurityToken(
